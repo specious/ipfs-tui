@@ -1,5 +1,7 @@
 # ipfs-tui
+
 ## The Terminal User Interface for Go-IPFS 📠
+
 ![file ui](./assets/file_ui.png)
 
 ## Build/Run
@@ -20,11 +22,11 @@ go build
 
 Libraries used:
 * [Bubble Tea](https://github.com/charmbracelet/bubbletea)
-* [teacup](https://github.com/knipferrc/teacup) 
+* [teacup](https://github.com/mistakenelf/teacup)
 * [go-ipfs-api](https://github.com/ipfs/go-ipfs-api)
 
 The structure of this project heavily follows:
-* [fm (Bubble Tea Project)](https://github.com/knipferrc/fm) 
+* [fm (Bubble Tea Project)](https://github.com/knipferrc/fm)
 * [PJ (Bubble Tea Project)](https://github.com/bashbunni/pjs)
 
 ## Navigation
@@ -69,4 +71,4 @@ The structure of this project heavily follows:
 
 ## Contributing
 
-Welcome! Feel free to reach out on Discord (jawmes#4960), I would love to collaborate with others on this project. 
+Welcome! Feel free to reach out on Discord (jawmes#4960), I would love to collaborate with others on this project.

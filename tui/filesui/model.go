@@ -7,7 +7,7 @@ import (
 	"github.com/charmbracelet/bubbles/list"
 	tea "github.com/charmbracelet/bubbletea"
 	"github.com/charmbracelet/lipgloss"
-	"github.com/knipferrc/teacup/filetree"
+	"github.com/mistakenelf/teacup/filetree"
 )
 
 type sessionState int
@@ -38,7 +38,7 @@ var (
 )
 
 type Model struct {
-	filetree       filetree.Bubble
+	filetree       filetree.Model
 	list           list.Model
 	state          sessionState
 	activeBox      int
@@ -98,8 +98,11 @@ func (d itemDelegate) Render(w io.Writer, m list.Model, index int, listItem list
 	fn := itemStyle.Render
 
 	if index == m.Index() {
-		fn = func(s string) string {
-			return selectedItemStyle.Render("  " + s)
+		fn = func(s ...string) string {
+			if len(s) > 0 {
+				return selectedItemStyle.Render("  " + s[0])
+			}
+			return selectedItemStyle.Render("  ")
 		}
 	}
 
